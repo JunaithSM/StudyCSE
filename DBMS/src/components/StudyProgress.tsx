@@ -99,7 +99,7 @@ export default function StudyProgress({
 
       {/* Unit Filter Navigation Rows */}
       <div>
-        <div className="flex items-center justify-between mb-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
           <h3 className="text-[10px] font-bold text-slate-450 uppercase tracking-widest">Syllabus Breakdown (R2021 Regulation)</h3>
           <button 
             type="button"

@@ -74,11 +74,11 @@ export default function QuestionCard({
     >
       {/* Question Header Card */}
       <div 
-        className="p-5 flex items-start justify-between cursor-pointer select-none"
+        className="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-start justify-between cursor-pointer select-none gap-3"
         onClick={() => setIsOpen(!isOpen)}
       >
-        <div className="flex-1 pr-4">
-          <div className="flex items-center space-x-2.5 mb-2.5 flex-wrap gap-y-1">
+        <div className="flex-1 min-w-0">
+          <div className="flex items-center space-x-2.5 mb-2 flex-wrap gap-y-1">
             <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border ${getBadgeColors(question.type)}`}>
               {marksLabel}
             </span>
@@ -92,7 +92,7 @@ export default function QuestionCard({
           </h3>
           
           {/* Concept tags row */}
-          <div className="flex items-center space-x-2 mt-3 flex-wrap gap-y-1 text-[10px] text-slate-400">
+          <div className="flex items-center space-x-2 mt-2.5 flex-wrap gap-y-1 text-[10px] text-slate-400">
             <span className="font-medium text-slate-500 font-mono">Core:</span>
             {question.keywords.map((kw, i) => (
               <span key={i} className="bg-white/5 border border-white/5 rounded px-1.5 py-0.5 text-slate-300 font-mono">
@@ -103,7 +103,7 @@ export default function QuestionCard({
         </div>
 
         {/* Action button panel */}
-        <div className="flex items-center space-x-2 self-start" onClick={(e) => e.stopPropagation()}>
+        <div className="flex items-center space-x-2 self-start mt-1 sm:mt-0 pt-1 sm:pt-0" onClick={(e) => e.stopPropagation()}>
           <button
             type="button"
             id={`btn_toggle_bookmark_${question.id}`}
@@ -111,11 +111,11 @@ export default function QuestionCard({
             className={`p-2 rounded-xl border transition-all ${
               isBookmarked 
                 ? 'bg-amber-500/20 border-amber-400/40 text-amber-300 shadow-md shadow-amber-500/10' 
-                : 'bg-white/5 border-white/10 text-slate-400 hover:bg-white/10 hover:text-slate-200'
+                : 'bg-white/5 border-white/10 text-slate-400 hover:bg-white/10 hover:text-slate-205'
             }`}
             title="Add to Revision Bookmark"
           >
-            <Bookmark className="w-4.5 h-4.5 fill-current" />
+            <Bookmark className="w-4 h-4 sm:w-4.5 sm:h-4.5 fill-current" />
           </button>
           
           <button
@@ -125,37 +125,37 @@ export default function QuestionCard({
             className={`p-2 rounded-xl border transition-all ${
               isCompleted 
                 ? 'bg-emerald-500/20 border-emerald-450/40 text-emerald-300 shadow-md shadow-emerald-500/10' 
-                : 'bg-white/5 border-white/10 text-slate-400 hover:bg-white/10 hover:text-slate-200'
+                : 'bg-white/5 border-white/10 text-slate-400 hover:bg-white/10 hover:text-slate-205'
             }`}
             title="Mark as Studied"
           >
-            <CheckCircle2 className="w-4.5 h-4.5" />
+            <CheckCircle2 className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
           </button>
 
           <button
             type="button"
             onClick={() => setIsOpen(!isOpen)}
-            className="p-2 rounded-xl border border-white/10 bg-white/5 text-slate-400 hover:bg-white/10 hover:text-slate-200 transition-all"
+            className="p-2 rounded-xl border border-white/10 bg-white/5 text-slate-400 hover:bg-white/10 hover:text-slate-205 transition-all"
           >
-            {isOpen ? <ChevronUp className="w-4.5 h-4.5" /> : <ChevronDown className="w-4.5 h-4.5" />}
+            {isOpen ? <ChevronUp className="w-4 h-4 sm:w-4.5 sm:h-4.5" /> : <ChevronDown className="w-4 h-4 sm:w-4.5 sm:h-4.5" />}
           </button>
         </div>
       </div>
 
       {/* Accordion Expandable Detailed Answer Content */}
       {isOpen && (
-        <div className="border-t border-white/10 p-6 bg-slate-900/10 space-y-4">
+        <div className="border-t border-white/10 p-4 sm:p-6 bg-slate-900/10 space-y-4">
           <div className="prose prose-sm max-w-none text-slate-350">
             <h4 className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2 font-mono">Exemplary Answer Mapping</h4>
             <div 
-              className="bg-slate-900/60 p-5 rounded-xl border border-white/5 font-sans leading-relaxed text-sm shadow-2xs text-slate-200"
+              className="bg-slate-900/60 p-4 sm:p-5 rounded-xl border border-white/5 font-sans leading-relaxed text-sm shadow-2xs text-slate-200 overflow-x-auto block w-full no-scrollbar"
               dangerouslySetInnerHTML={{ __html: question.answer }}
             />
           </div>
 
           {/* Anna University Evaluation Scheme Info box */}
           {question.markingScheme && (
-            <div className="bg-amber-500/10 border border-amber-500/20 rounded-xl p-4 text-xs">
+            <div className="bg-amber-500/10 border border-amber-500/20 rounded-xl p-3.5 sm:p-4 text-xs">
               <div className="flex items-center space-x-2 text-amber-300 font-semibold mb-1.5 font-mono">
                 <FileText className="w-4 h-4 text-amber-400" />
                 <span>Anna University Evaluation Key</span>

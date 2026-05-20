@@ -142,18 +142,18 @@ export default function ExamSimulator({
       </div>
 
       {paper ? (
-        <div className="bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-2xl shadow-xl p-8 max-w-4xl mx-auto space-y-8 relative overflow-hidden font-sans">
+        <div className="bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-2xl shadow-xl p-4 sm:p-8 max-w-4xl mx-auto space-y-8 relative overflow-hidden font-sans">
           
           {/* Watermark/Layout elements to look like a university question sheet */}
-          <div className="border-4 border-double border-white/10 p-6 text-center space-y-1 relative bg-white/2 rounded-xl">
-            <div className="absolute right-4 top-4 text-[10px] font-mono border border-white/10 bg-white/5 px-2.5 py-0.5 rounded text-slate-350 font-bold">
+          <div className="border-4 border-double border-white/10 p-4 sm:p-6 text-center space-y-1 relative bg-white/2 rounded-xl">
+            <div className="sm:absolute right-4 top-4 relative mb-4 sm:mb-0 inline-block text-[10px] font-mono border border-white/10 bg-white/5 px-2.5 py-0.5 rounded text-slate-350 font-bold mx-auto">
               REG. NO.: [ 2026_AU_DBMS ]
             </div>
             
             <h4 className="text-xs font-semibold text-slate-400 font-mono tracking-widest uppercase mb-1">Anna University, Chennai</h4>
             <h5 className="text-[11px] font-bold text-slate-300 uppercase tracking-wide">B.E. / B.Tech. Degree Semester Examinations</h5>
             <div className="h-0.5 w-1/4 bg-white/20 mx-auto my-2" />
-            <h2 className="text-sm font-extrabold text-white tracking-wide font-mono uppercase pb-1 leading-normal">CS3492 — DATABASE MANAGEMENT SYSTEMS</h2>
+            <h2 className="text-xs sm:text-sm font-extrabold text-white tracking-wide font-mono uppercase pb-1 leading-normal">CS3492 — DATABASE MANAGEMENT SYSTEMS</h2>
             <p className="text-[11px] font-medium text-slate-405 font-serif italic">Regulation 2021 — Under Graduate Curriculum Program</p>
             <div className="flex justify-between items-center text-[10px] font-mono font-semibold text-slate-400 pt-3.5 max-w-sm mx-auto">
               <span>Time: 3.00 Hours</span>
@@ -163,7 +163,7 @@ export default function ExamSimulator({
 
           {/* PART A segment */}
           <div className="space-y-4">
-            <div className="flex justify-between items-center border-b border-white/15 pb-1">
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-white/15 pb-1.5 gap-1.5">
               <h3 className="font-mono font-bold text-xs text-blue-300 tracking-wider">PART A — (10 × 2 = 20 Marks)</h3>
               <span className="text-[10px] font-semibold text-slate-400">Short Answers: All Questions Compulsory</span>
             </div>
@@ -201,7 +201,7 @@ export default function ExamSimulator({
                   </div>
 
                   {revealAnswerId[q.id] && (
-                    <div className="bg-slate-950/40 p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed max-w-3xl font-sans overflow-x-auto">
+                    <div className="bg-slate-950/40 p-4 sm:p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed max-w-3xl font-sans overflow-x-auto">
                       <div dangerouslySetInnerHTML={{ __html: q.answer }} />
                     </div>
                   )}
@@ -212,7 +212,7 @@ export default function ExamSimulator({
 
           {/* PART B segment */}
           <div className="space-y-4">
-            <div className="flex justify-between items-center border-b border-white/15 pb-1">
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-white/15 pb-1.5 gap-1.5">
               <h3 className="font-mono font-bold text-xs text-indigo-300 tracking-wider">PART B — (5 × 13 = 65 Marks)</h3>
               <span className="text-[10px] font-semibold text-slate-400">Essay Answers: One Question per Unit</span>
             </div>
@@ -250,7 +250,7 @@ export default function ExamSimulator({
                   </div>
 
                   {revealAnswerId[q.id] && (
-                    <div className="bg-slate-950/40 p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed space-y-4 max-w-3xl font-sans overflow-x-auto">
+                    <div className="bg-slate-950/40 p-4 sm:p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed space-y-4 max-w-3xl font-sans overflow-x-auto">
                       <div dangerouslySetInnerHTML={{ __html: q.answer }} />
                       {q.markingScheme && (
                         <div className="bg-amber-500/10 border border-amber-500/25 p-4 rounded-xl text-[11px] text-amber-250 font-sans shadow-inner">
@@ -269,7 +269,7 @@ export default function ExamSimulator({
 
           {/* PART C segment */}
           <div className="space-y-4">
-            <div className="flex justify-between items-center border-b border-white/15 pb-1">
+            <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center border-b border-white/15 pb-1.5 gap-1.5">
               <h3 className="font-mono font-bold text-xs text-purple-300 tracking-wider">PART C — (1 × 15 = 15 Marks)</h3>
               <span className="text-[10px] font-semibold text-slate-400">Comprehensive Case / Design Query</span>
             </div>
@@ -305,7 +305,7 @@ export default function ExamSimulator({
               </div>
 
               {revealAnswerId[paper.partC.id] && (
-                <div className="bg-slate-950/40 p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed space-y-4 max-w-3xl font-sans overflow-x-auto">
+                <div className="bg-slate-950/40 p-4 sm:p-5 rounded-xl border border-white/5 text-slate-205 text-xs leading-relaxed space-y-4 max-w-3xl font-sans overflow-x-auto">
                   <div dangerouslySetInnerHTML={{ __html: paper.partC.answer }} />
                   {paper.partC.markingScheme && (
                     <div className="bg-purple-500/10 border border-purple-500/25 p-4 rounded-xl text-[11px] text-purple-250 font-sans shadow-inner">

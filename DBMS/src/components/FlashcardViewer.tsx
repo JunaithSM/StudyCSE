@@ -104,7 +104,7 @@ export default function FlashcardViewer({
               }`}
             >
               {/* FRONT SIDE */}
-              <div className={`absolute inset-0 w-full h-full p-8 flex flex-col justify-between backface-invisible ${isFlipped ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
+              <div className={`absolute inset-0 w-full h-full p-5 sm:p-8 flex flex-col justify-between backface-invisible ${isFlipped ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
                 <div className="flex justify-between items-center text-[10px] font-mono tracking-widest text-teal-400 font-bold">
                   <span>CS3492 EXAM PILOT PREP</span>
                   <span>{activeCard.unitName}</span>
@@ -114,7 +114,7 @@ export default function FlashcardViewer({
                   <span className="text-[10px] font-mono uppercase bg-teal-500/20 text-teal-300 px-3 py-1 rounded-full font-extrabold border border-teal-500/25">
                     Question {currentIndex + 1} of {filteredCards.length}
                   </span>
-                  <blockquote className="text-base sm:text-lg font-bold leading-relaxed tracking-normal font-sans text-white px-2">
+                  <blockquote className="text-sm sm:text-base md:text-lg font-bold leading-relaxed tracking-normal font-sans text-white px-2">
                     "{activeCard.question}"
                   </blockquote>
                 </div>
@@ -126,13 +126,13 @@ export default function FlashcardViewer({
               </div>
 
               {/* BACK SIDE */}
-              <div className={`absolute inset-0 w-full h-full p-8 flex flex-col justify-between bg-slate-900/95 backdrop-blur-xl rounded-3xl border border-white/10 overflow-y-auto backface-invisible rotate-y-180 transition-opacity duration-300 ${isFlipped ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
+              <div className={`absolute inset-0 w-full h-full p-5 sm:p-8 flex flex-col justify-between bg-slate-900/95 backdrop-blur-xl rounded-3xl border border-white/10 overflow-y-auto backface-invisible rotate-y-180 transition-opacity duration-300 ${isFlipped ? 'opacity-100' : 'opacity-0 pointer-events-none'}`}>
                 <div className="flex justify-between items-center text-[10px] font-mono text-slate-400 border-b border-white/10 pb-2.5">
                   <span className="font-extrabold text-teal-400 uppercase tracking-wider">Evaluation Sheet Key</span>
                   <span>Question {currentIndex + 1} of {filteredCards.length}</span>
                 </div>
 
-                <div className="my-auto py-5 text-slate-200 text-sm leading-relaxed overflow-y-auto max-h-[180px]" onClick={(e) => e.stopPropagation()}>
+                <div className="my-auto py-3 text-slate-200 text-sm leading-relaxed overflow-y-auto overflow-x-auto max-h-[180px] w-full" onClick={(e) => e.stopPropagation()}>
                   <div dangerouslySetInnerHTML={{ __html: activeCard.answer }} />
                 </div>
 

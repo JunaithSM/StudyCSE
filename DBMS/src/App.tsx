@@ -138,32 +138,32 @@ export default function App() {
       {/* Upper Navigation bar & Brand Header */}
       <nav className="bg-slate-950/40 backdrop-blur-xl border-b border-white/10 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between h-16">
+          <div className="flex flex-col md:flex-row md:items-center justify-between py-2 md:py-0 min-h-[4rem] gap-2">
             
             {/* College Logo Title */}
-            <div className="flex items-center space-x-3">
-              <div className="p-2.5 bg-gradient-to-br from-blue-550 to-indigo-550 text-white rounded-xl shadow-md shadow-blue-500/20">
-                <Database className="w-5.5 h-5.5 text-blue-105" />
+            <div className="flex items-center space-x-3 py-2 sm:py-0">
+              <div className="p-2 sm:p-2.5 bg-gradient-to-br from-blue-550 to-indigo-550 text-white rounded-xl shadow-md shadow-blue-500/20 shrink-0">
+                <Database className="w-5 h-5 sm:w-5.5 sm:h-5.5 text-blue-105" />
               </div>
-              <div>
+              <div className="min-w-0">
                 <span className="text-[9px] font-bold text-blue-400 block tracking-widest leading-none font-mono uppercase">Anna University</span>
-                <h1 className="text-sm font-extrabold bg-gradient-to-br from-white via-slate-100 to-slate-400 bg-clip-text text-transparent tracking-tight leading-normal">CS3492 — DBMS Exam Companion</h1>
+                <h1 className="text-xs sm:text-sm font-extrabold bg-gradient-to-br from-white via-slate-100 to-slate-400 bg-clip-text text-transparent tracking-tight leading-normal truncate">CS3492 — DBMS Exam Companion</h1>
               </div>
             </div>
 
             {/* Menu Tabs Navigation */}
-            <div className="flex items-center space-x-1 sm:space-x-2">
+            <div className="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar py-2 sm:py-0">
               <button
                 type="button"
                 id="tab_study"
                 onClick={() => setActiveTab('study')}
-                className={`flex items-center space-x-2 text-xs font-semibold px-3 py-2 rounded-xl border transition-all ${
+                className={`flex items-center space-x-1.5 sm:space-x-2 text-xs font-semibold px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border transition-all shrink-0 ${
                   activeTab === 'study'
                     ? 'bg-blue-500/15 border-blue-400/30 text-blue-200 shadow-md shadow-blue-500/5'
                     : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-slate-200'
                 }`}
               >
-                <BookOpen className="w-4 h-4 text-blue-400" />
+                <BookOpen className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-blue-400" />
                 <span className="hidden sm:inline">Unit Navigator</span>
               </button>
 
@@ -171,13 +171,13 @@ export default function App() {
                 type="button"
                 id="tab_flashcards"
                 onClick={() => setActiveTab('flashcards')}
-                className={`flex items-center space-x-2 text-xs font-semibold px-3 py-2 rounded-xl border transition-all ${
+                className={`flex items-center space-x-1.5 sm:space-x-2 text-xs font-semibold px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border transition-all shrink-0 ${
                   activeTab === 'flashcards'
                     ? 'bg-teal-500/15 border-teal-400/30 text-teal-200 shadow-md shadow-teal-500/5'
                     : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-slate-200'
                 }`}
               >
-                <HelpCircle className="w-4 h-4 text-teal-400" />
+                <HelpCircle className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-teal-400" />
                 <span className="hidden sm:inline">Active Recall</span>
               </button>
 
@@ -185,13 +185,13 @@ export default function App() {
                 type="button"
                 id="tab_exam"
                 onClick={() => setActiveTab('exam')}
-                className={`flex items-center space-x-2 text-xs font-semibold px-3 py-2 rounded-xl border transition-all ${
+                className={`flex items-center space-x-1.5 sm:space-x-2 text-xs font-semibold px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl border transition-all shrink-0 ${
                   activeTab === 'exam'
                     ? 'bg-purple-500/15 border-purple-400/30 text-purple-200 shadow-md shadow-purple-500/5'
                     : 'bg-white/5 border-transparent text-slate-400 hover:bg-white/10 hover:text-slate-200'
                 }`}
               >
-                <ClipboardList className="w-4 h-4 text-purple-400" />
+                <ClipboardList className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-purple-400" />
                 <span className="hidden sm:inline">Model Exams</span>
               </button>
 
@@ -199,10 +199,11 @@ export default function App() {
                 type="button"
                 id="tab_export"
                 onClick={() => setActiveTab('export')}
-                className={`flex items-center space-x-2.5 text-xs font-semibold px-3.5 py-2.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white rounded-xl transition-all shadow-lg shadow-emerald-500/20 border border-emerald-400/40`}
+                className={`flex items-center space-x-1.5 sm:space-x-2 text-xs font-semibold px-2.5 sm:px-3.5 py-1.5 sm:py-2.5 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-600 hover:to-teal-600 text-white rounded-xl transition-all shadow-lg shadow-emerald-500/20 border border-emerald-400/40 shrink-0`}
               >
-                <Download className="w-4 h-4" />
-                <span>Export HTML</span>
+                <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
+                <span className="hidden sm:inline">Export HTML</span>
+                <span className="sm:hidden">Export</span>
               </button>
             </div>
 
@@ -228,11 +229,11 @@ export default function App() {
             />
 
             {/* Filter and Search console block */}
-            <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-6 shadow-xl space-y-5">
-              <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div className="bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-4 sm:p-6 shadow-xl space-y-5">
+              <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
                 
                 {/* Search query tracker */}
-                <div className="relative flex-1 max-w-md">
+                <div className="relative flex-1 w-full lg:max-w-md">
                   <Search className="absolute left-3.5 top-[14px] h-4.5 w-4.5 text-slate-450" />
                   <input
                     type="text"
@@ -253,7 +254,7 @@ export default function App() {
                 </div>
 
                 {/* Score filtering buttons */}
-                <div className="flex items-center space-x-2 flex-wrap gap-y-1 text-xs font-semibold">
+                <div className="flex items-center gap-2 flex-wrap text-xs font-semibold">
                   <span className="text-slate-400 hidden sm:inline mr-1 text-[11px] uppercase tracking-wider font-mono">Exam Type:</span>
                   {(['all', '2marks', '13marks', '15marks'] as const).map((typeVal) => (
                     <button
@@ -261,7 +262,7 @@ export default function App() {
                       type="button"
                       id={`btn_filter_type_${typeVal}`}
                       onClick={() => setActiveType(typeVal)}
-                      className={`px-3.5 py-2 rounded-xl border text-xs font-semibold transition-all capitalize ${
+                      className={`px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl border text-xs font-semibold transition-all capitalize ${
                         activeType === typeVal
                           ? 'bg-blue-500 border-blue-400 text-white shadow-lg shadow-blue-500/20'
                           : 'bg-white/5 border-white/5 text-slate-300 hover:bg-white/10 hover:text-white'
@@ -277,7 +278,7 @@ export default function App() {
                   type="button"
                   id="btn_filter_bookmarks"
                   onClick={() => setShowBookmarksOnly(!showBookmarksOnly)}
-                  className={`flex items-center space-x-2 text-xs font-bold px-4 py-2 rounded-xl border transition-all ${
+                  className={`flex items-center justify-center space-x-2 text-xs font-bold px-4 py-2 rounded-xl border transition-all w-full lg:w-auto ${
                     showBookmarksOnly
                       ? 'bg-amber-500/25 border-amber-400/40 text-amber-200 shadow-md shadow-amber-500/10'
                       : 'bg-white/5 border-white/5 text-slate-300 hover:bg-white/10 hover:text-white'

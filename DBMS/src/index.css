@@ -24,3 +24,26 @@
   animation: spin-slow 12s linear infinite;
 }
 
+/* Custom scrollbar utilities for touch devices */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;  
+}
+
+/* Ensure tables in answer sheets don't clip */
+table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+code, pre {
+  word-break: break-all;
+  white-space: pre-wrap;
+}
+
