@@ -1,0 +1,6 @@
+{
+  "name": "CS3492 DBMS Exam Study Guide",
+  "description": "Interactive study platform for CS3492 Database Management Systems. Includes important 2-mark, 13-mark, and 15-mark questions with answers, study tools, quizzes, and standard HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
