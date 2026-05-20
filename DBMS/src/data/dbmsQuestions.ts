@@ -164,7 +164,7 @@ export const DBMS_QUESTIONS: Question[] = [
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-4 text-sm">2. Structural Architecture Diagram (Conceptual Representation)</h4>
-    <div class="p-3 my-2 border border-slate-200 bg-slate-50 rounded-lg text-slate-700 font-mono text-xs overflow-x-auto leading-relaxed whitespace-pre-wrap">
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-300 font-mono text-xs overflow-x-auto whitespace-pre block w-full no-scrollbar leading-relaxed">
   +------------------+     +------------------+     +------------------+
   |  External View 1 |     |  External View 2 |     |  External View N |
   +------------------+     +------------------+     +------------------+
@@ -225,8 +225,8 @@ export const DBMS_QUESTIONS: Question[] = [
       <li><strong>File Manager:</strong> Administers space allocation on physical discs, configuring file pointers and base space schemas.</li>
     </ul>
 
-    <h4 class="font-semibold text-gray-850 mt-3 text-sm">3. System Architecture Block Diagram</h4>
-    <div class="p-3 my-2 border border-slate-200 bg-slate-50 rounded-lg text-slate-700 font-mono text-xs overflow-x-auto whitespace-pre leading-normal">
+    <h4 class="font-semibold text-gray-800 mt-3 text-sm">3. System Architecture Block Diagram</h4>
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-355 font-mono text-[11px] overflow-x-auto whitespace-pre block w-full no-scrollbar leading-relaxed">
                       [ Users: Programmers, DBAs, End-Users ]
                                       |
          +----------------------------+----------------------------+
@@ -281,7 +281,7 @@ export const DBMS_QUESTIONS: Question[] = [
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-4 text-sm">2. University ER Diagram structure Representation</h4>
-    <div class="p-3 my-2 border border-slate-200 bg-slate-50 rounded-lg text-slate-700 font-mono text-xs overflow-x-auto whitespace-pre leading-relaxed">
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-355 font-mono text-[11px] overflow-x-auto whitespace-pre block w-full no-scrollbar leading-relaxed">
      +-----------------------------------------------------------------+
      |                                                                 |
      |   ((PhoneNums)) [Double]           ((Age)) [Dashed]             |
@@ -336,7 +336,7 @@ export const DBMS_QUESTIONS: Question[] = [
     </ul>
 
     <h4 class="font-semibold text-gray-805 mt-4 text-sm">2. Complete System ER Diagram Representation</h4>
-    <div class="p-3 my-2 border border-slate-200 bg-slate-50 rounded-lg text-slate-700 font-mono text-xs overflow-x-auto whitespace-pre leading-relaxed">
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-355 font-mono text-[11px] overflow-x-auto whitespace-pre block w-full no-scrollbar leading-relaxed">
                              ((Phone_No)) [Double Ellipse]
                                  |
   +--------+ (1)  [Offers]  +----------+ (M)  [Borrower]   +------+
@@ -401,16 +401,16 @@ export const DBMS_QUESTIONS: Question[] = [
 
     <h4 class="font-semibold text-gray-800 mt-2 text-sm">1. Relational Algebra Classifications</h4>
     <ul class="list-disc pl-5 text-xs mt-1 space-y-1">
-      <li><strong>Unary Operators:</strong> Accept a single relation operand (e.g., Selection $\\sigma$ and Projection $\\pi$).</li>
-      <li><strong>Binary Operators:</strong> Accept two relation operands (e.g., Union $\\cup$, Difference $-$, Cartesian Product $\\times$).</li>
-      <li><strong>Derived/Additional Operators:</strong> Constructed from combinations of fundamental operators to simplify complex queries (e.g., Natural Join $\\bowtie$, Theta Join $\\bowtie_\\theta$, Intersection $\\cap$, Division $\\div$).</li>
+      <li><strong>Unary Operators:</strong> Accept a single relation operand (e.g., Selection <strong>&sigma;</strong> and Projection <strong>&pi;</strong>).</li>
+      <li><strong>Binary Operators:</strong> Accept two relation operands (e.g., Union <strong>&cup;</strong>, Difference <strong>&minus;</strong>, Cartesian Product <strong>&times;</strong>).</li>
+      <li><strong>Derived/Additional Operators:</strong> Constructed from combinations of fundamental operators to simplify complex queries (e.g., Natural Join <strong>&#8904;</strong>, Theta Join <strong>&#8904;<sub>&theta;</sub></strong>, Intersection <strong>&cap;</strong>, Division <strong>&divide;</strong>).</li>
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Source Dataset Representation</h4>
-    <div class="grid grid-cols-2 gap-4 my-2">
-      <div class="border p-2 bg-slate-50 rounded">
-        <strong class="text-xs font-mono block mb-1">Relation: Student(S_ID, Name, Dept)</strong>
-        <pre class="text-[10px] font-mono leading-none">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-2">
+      <div class="border border-white/10 p-3 bg-slate-950/60 rounded-xl text-slate-300">
+        <strong class="text-xs font-mono block mb-1.5 text-blue-405">Relation: Student(S_ID, Name, Dept)</strong>
+        <pre class="text-[10px] font-mono leading-none overflow-x-auto">
 S_ID | Name  | Dept
 -------------------
 S01  | Alice | CSE
@@ -418,9 +418,9 @@ S02  | Bob   | ECE
 S03  | David | CSE
         </pre>
       </div>
-      <div class="border p-2 bg-slate-50 rounded">
-        <strong class="text-xs font-mono block mb-1">Relation: Course(C_ID, Title, Dept)</strong>
-        <pre class="text-[10px] font-mono leading-none">
+      <div class="border border-white/10 p-3 bg-slate-950/60 rounded-xl text-slate-300">
+        <strong class="text-xs font-mono block mb-1.5 text-blue-405">Relation: Course(C_ID, Title, Dept)</strong>
+        <pre class="text-[10px] font-mono leading-none overflow-x-auto">
 C_ID | Title | Dept
 -------------------
 CS11 | DBMS  | CSE
@@ -432,20 +432,20 @@ EC22 | VLSI  | ECE
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">3. Operation Breakdowns & Execution results</h4>
     <ul class="list-decimal pl-5 text-xs space-y-2 mt-1">
       <li>
-        <strong>Selection ($\sigma$):</strong> Filters rows.
-        <div class="font-mono text-blue-800 mt-1">$\sigma_{Dept = 'CSE'}(Student)$</div>
-        <p class="text-gray-600 block text-xs mt-0.5">Returns Alice and David tuples.</p>
+        <strong>Selection (&sigma;):</strong> Filters rows.
+        <div class="font-mono text-blue-300 mt-1">&sigma;<sub>Dept = 'CSE'</sub>(Student)</div>
+        <p class="text-slate-405 block text-xs mt-0.5">Returns Alice and David tuples.</p>
       </li>
       <li>
-        <strong>Projection ($\pi$):</strong> Projects unique column fields.
-        <div class="font-mono text-blue-800 mt-1">$\pi_{Name, Dept}(Student)$</div>
-        <p class="text-gray-600 text-xs mt-0.5">Discards S_ID, projecting name and department records, automatically eliminating duplicates.</p>
+        <strong>Projection (&pi;):</strong> Projects unique column fields.
+        <div class="font-mono text-blue-300 mt-1">&pi;<sub>Name, Dept</sub>(Student)</div>
+        <p class="text-slate-405 text-xs mt-0.5">Discards S_ID, projecting name and department records, automatically eliminating duplicates.</p>
       </li>
       <li>
-        <strong>Natural Join ($\bowtie$):</strong> Couples attributes on matching columns across relations.
-        <div class="font-mono text-blue-800 mt-1">$Student \\bowtie Course$</div>
-        <p class="text-gray-600 text-xs mt-0.5">Pairs tuples where Student.Dept matches Course.Dept.</p>
-        <span class="font-mono text-[10px] text-green-700 bg-green-50 block mt-1 p-1 rounded border border-green-100">
+        <strong>Natural Join (&#8904;):</strong> Couples attributes on matching columns across relations.
+        <div class="font-mono text-blue-300 mt-1">Student &#8904; Course</div>
+        <p class="text-slate-405 text-xs mt-0.5">Pairs tuples where Student.Dept matches Course.Dept.</p>
+        <span class="font-mono text-[10px] text-emerald-300 bg-emerald-950/40 block mt-1.5 p-2 rounded-xl border border-emerald-500/20 overflow-x-auto block w-full no-scrollbar">
           S_ID | Name  | Dept | C_ID | Title<br/>
           ----------------------------------<br/>
           S01  | Alice | CSE  | CS11 | DBMS<br/>
@@ -454,7 +454,7 @@ EC22 | VLSI  | ECE
         </span>
       </li>
       <li>
-        <strong>Division ($\div$):</strong> Relies on finding tuples in one relation connected to all relevant target tuples in another. It represents "Find parents matching all features" logical operations.
+        <strong>Division (&divide;):</strong> Relies on finding tuples in one relation connected to all relevant target tuples in another. It represents "Find parents matching all features" logical operations.
       </li>
     </ul>`,
     keywords: ['Relational algebra', 'Selection', 'Projection', 'Natural join', 'Division operator'],
@@ -503,10 +503,10 @@ EC22 | VLSI  | ECE
     unitName: 'Database Design & SQL',
     type: '2marks',
     question: 'Define Boyce-Codd Normal Form (BCNF). How does it differ from 3NF?',
-    answer: `A relation $R$ is in <strong>Boyce-Codd Normal Form (BCNF)</strong> if, for every non-trivial functional dependency $X \\rightarrow Y$, the left-hand side ($X$) is a **super key** of $R$.<br/><br/>
+    answer: `A relation <strong>R</strong> is in <strong>Boyce-Codd Normal Form (BCNF)</strong> if, for every non-trivial functional dependency <strong>X &rarr; Y</strong>, the left-hand side (<strong>X</strong>) is a **super key** of <strong>R</strong>.<br/><br/>
     <strong>Core Distinctions from 3NF:</strong>
     <ul class="list-disc pl-5 mt-1 space-y-1">
-      <li>Under <strong>3NF</strong>, a dependency $X \\rightarrow Y$ is allowed if $X$ is a super key <em>OR</em> $Y$ is a prime attribute.</li>
+      <li>Under <strong>3NF</strong>, a dependency <strong>X &rarr; Y</strong> is allowed if <strong>X</strong> is a super key <em>OR</em> <strong>Y</strong> is a prime attribute.</li>
       <li><strong>BCNF</strong> eliminates the prime-attribute exception. BCNF is stricter than 3NF, ensuring that non-superkey determinants are completely decomposed, resolving overlapping key redundancies.</li>
     </ul>`,
     keywords: ['BCNF', '3NF', 'Super key', 'Prime attribute', 'Overlapping keys'],
@@ -652,15 +652,15 @@ EC22 | VLSI  | ECE
     answer: `<strong>Joins</strong> in SQL allow developers to link columns across different tables by querying matching key pairs.
 
     <h4 class="font-semibold text-gray-805 mt-2.5 text-sm">Base Tables</h4>
-    <div class="grid grid-cols-2 gap-4 my-2 text-[10px]">
-      <div class="p-2 border bg-slate-50 font-mono">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-2 text-[10.5px]">
+      <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-slate-300 overflow-x-auto block w-full no-scrollbar">
         <strong>Table A: EMP</strong><br/>
         Emp_ID | Name  | Dept_ID<br/>
         101    | Alan  | D1<br/>
         102    | Sarah | D2<br/>
         103    | James | NULL
       </div>
-      <div class="p-2 border bg-slate-50 font-mono">
+      <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-slate-300 overflow-x-auto block w-full no-scrollbar">
         <strong>Table B: DEPT</strong><br/>
         Dept_ID | Dept_Name<br/>
         D1      | IT<br/>
@@ -716,8 +716,8 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">1. Views (Virtual Tables)</h4>
     <p class="text-xs">A view is a virtual table that derives its dataset on-the-fly from a underlying base query. It enhances query security by masking sensitive columns.</p>
-    <div class="p-2 bg-slate-50 rounded border mt-1">
-      <span class="font-mono text-[10px] text-blue-800 block">
+    <div class="p-3.5 border border-white/10 bg-slate-950/60 rounded-xl mt-1.5 overflow-x-auto block w-full no-scrollbar">
+      <span class="font-mono text-[10.5px] text-blue-300 block">
         CREATE VIEW CSE_Staff AS<br/>
         SELECT ID, Name, Email FROM Teacher WHERE Dept = 'CSE';
       </span>
@@ -725,8 +725,8 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">2. Stored Procedures</h4>
     <p class="text-xs">Stored Procedures are pre-compiled arrays of SQL and procedural queries stored in the database. They can receive input and output variables, and enforce sequential transaction routines.</p>
-    <div class="p-2 bg-slate-50 rounded border mt-1">
-      <span class="font-mono text-[10px] text-blue-800 block">
+    <div class="p-3.5 border border-white/10 bg-slate-950/60 rounded-xl mt-1.5 overflow-x-auto block w-full no-scrollbar">
+      <span class="font-mono text-[10.5px] text-blue-300 block">
         CREATE PROCEDURE GiveBonus(IN dept VARCHAR(20), IN bonus_val INT)<br/>
         BEGIN<br/>
         &nbsp;&nbsp;UPDATE Payroll SET Salary = Salary + bonus_val<br/>
@@ -737,8 +737,8 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">3. Stored Functions</h4>
     <p class="text-xs">Functions are similar to procedures but they **MUST** return a singular scalar value. They are invoked directly within standard SQL queries (e.g., inside <code>SELECT</code> blocks).</p>
-    <div class="p-2 bg-slate-50 rounded border mt-1">
-      <span class="font-mono text-[10px] text-blue-800 block">
+    <div class="p-3.5 border border-white/10 bg-slate-950/60 rounded-xl mt-1.5 overflow-x-auto block w-full no-scrollbar">
+      <span class="font-mono text-[10.5px] text-blue-300 block">
         CREATE FUNCTION CalculateTax(sal DOUBLE) RETURNS DOUBLE<br/>
         DETERMINISTIC<br/>
         BEGIN<br/>
@@ -758,55 +758,55 @@ EC22 | VLSI  | ECE
     unitId: 2,
     unitName: 'Database Design & SQL',
     type: '15marks',
-    question: 'Trace the decomposition process of relation schema $R(A, B, C, D, E, F)$ with a set of FDs. Validate lossless join decomposition and dependency preservation steps.',
+    question: 'Trace the decomposition process of relation schema R(A, B, C, D, E, F) with a set of FDs. Validate lossless join decomposition and dependency preservation steps.',
     answer: `Let's perform standard relational normalization with analytical validation.
 
     <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. Problem Definition</h4>
-    Relation Schema: $R(A, B, C, D, E, F)$<br/>
-    Functional Dependencies ($F$):
-    <ul class="list-disc pl-5 mt-1 font-mono text-[10px] text-blue-900 bg-slate-50 p-2 rounded">
-      <li>FD1: $A \rightarrow B$</li>
-      <li>FD2: $C \rightarrow D$</li>
-      <li>FD3: $A, C \rightarrow E, F$</li>
+    Relation Schema: <strong>R(A, B, C, D, E, F)</strong><br/>
+    Functional Dependencies (<strong>F</strong>):
+    <ul class="list-disc pl-5 mt-1.5 font-mono text-[10.5px] text-blue-300 bg-slate-950/60 p-3 rounded-xl border border-white/10">
+      <li>FD1: A &rarr; B</li>
+      <li>FD2: C &rarr; D</li>
+      <li>FD3: A, C &rarr; E, F</li>
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Compute Candidate Keys</h4>
     <p class="text-xs">Let's check attribute closures:</p>
-    <ul class="list-disc pl-5 text-xs">
-      <li>Attribute combination $(AC)^+ = \{A, C, B, D, E, F\} = R$.</li>
-      <li>No subset of $\{A, C\}$ can define $R$, as $A^+ = \{A, B\}$ and $C^+ = \{C, D\}$.</li>
-      <li>Therefore, $\{A, C\}$ is the unique <strong>Candidate Key</strong>.</li>
+    <ul class="list-disc pl-5 text-xs mt-1.5 space-y-1">
+      <li>Attribute combination <strong>(AC)<sup>+</sup></strong> = {A, C, B, D, E, F} = <strong>R</strong>.</li>
+      <li>No subset of {A, C} can define <strong>R</strong>, as <strong>A<sup>+</sup></strong> = {A, B} and <strong>C<sup>+</sup></strong> = {C, D}.</li>
+      <li>Therefore, <strong>{A, C}</strong> is the unique <strong>Candidate Key</strong>.</li>
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">3. Check 2NF Validity and Decomposition</h4>
-    <p class="text-xs">A partial dependency exists if a non-prime attribute depends on a subset of the candidate key (either only $A$ or only $C$).</p>
-    <ul class="list-disc pl-5 text-xs mt-1">
-      <li>In $A \rightarrow B$, the non-prime attribute $B$ depends on subset $A$. This is a <strong>partial dependency</strong>, violating 2NF.</li>
-      <li>In $C \rightarrow D$, the non-prime attribute $D$ depends on subset $C$. This is also a <strong>partial dependency</strong>.</li>
+    <p class="text-xs">A partial dependency exists if a non-prime attribute depends on a subset of the candidate key (either only <strong>A</strong> or only <strong>C</strong>).</p>
+    <ul class="list-disc pl-5 text-xs mt-1.5 space-y-1">
+      <li>In <strong>A &rarr; B</strong>, the non-prime attribute <strong>B</strong> depends on subset <strong>A</strong>. This is a <strong>partial dependency</strong>, violating 2NF.</li>
+      <li>In <strong>C &rarr; D</strong>, the non-prime attribute <strong>D</strong> depends on subset <strong>C</strong>. This is also a <strong>partial dependency</strong>.</li>
     </ul>
-    <p class="text-xs font-semibold mt-2">Decomposition into 2NF relations:</p>
-    <div class="p-2 border bg-blue-50/40 rounded mt-1 font-mono text-[10px] space-y-1">
-      <div>$R_1(A, B)$ with FD: $A \rightarrow B$ (Key: $A$)</div>
-      <div>$R_2(C, D)$ with FD: $C \rightarrow D$ (Key: $C$)</div>
-      <div>$R_3(A, C, E, F)$ with FD: $A, C \rightarrow E, F$ (Key: $\{A, C\}$)</div>
+    <p class="text-xs font-semibold mt-2.5">Decomposition into 2NF relations:</p>
+    <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl mt-1.5 font-mono text-[10.5px] space-y-1.5 text-slate-300">
+      <div><strong>R<sub>1</sub>(A, B)</strong> with FD: A &rarr; B (Key: A)</div>
+      <div><strong>R<sub>2</sub>(C, D)</strong> with FD: C &rarr; D (Key: C)</div>
+      <div><strong>R<sub>3</sub>(A, C, E, F)</strong> with FD: A, C &rarr; E, F (Key: {A, C})</div>
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">4. Lossless-Join Decomposition Validation</h4>
-    <blockquote class="border-l-4 pl-3 bg-gray-50/60 text-xs italic mt-1 text-gray-650">
-      Chase Method Rules: A join of relations $R_1 \bowtie R_2 \bowtie R_3$ is lossless if the intersection of attributes of joined paths contains a candidate key of at least one of those relations.
+    <blockquote class="border-l-4 border-blue-500/30 pl-3 bg-slate-950/40 text-xs italic mt-1.5 text-slate-400 py-1 rounded-r-lg">
+      Chase Method Rules: A join of relations R1 &#8904; R2 &#8904; R3 is lossless if the intersection of attributes of joined paths contains a candidate key of at least one of those relations.
     </blockquote>
-    <ul class="list-disc pl-5 text-xs space-y-1">
-      <li>$R_1 \cap R_3 = \{A\}$. Since $A$ is the primary key of $R_1$ ($A \rightarrow B$), this join is lossless.</li>
-      <li>$(R_1 \cup R_3) \cap R_2 = \{A, B, C, E, F\} \cap \{C, D\} = \{C\}$. Since $C$ is the primary key of $R_2$ ($C \rightarrow D$), this join is lossless.</li>
+    <ul class="list-disc pl-5 text-xs space-y-1.5 mt-1.5">
+      <li>R<sub>1</sub> &cap; R<sub>3</sub> = {A}. Since A is the primary key of R<sub>1</sub> (A &rarr; B), this join is lossless.</li>
+      <li>(R<sub>1</sub> &cup; R<sub>3</sub>) &cap; R<sub>2</sub> = {A, B, C, E, F} &cap; {C, D} = {C}. Since C is the primary key of R<sub>2</sub> (C &rarr; D), this join is lossless.</li>
       <li>Therefore, the decomposition is guaranteed to be <strong>lossless</strong>.</li>
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">5. Dependency Preservation Analysis</h4>
-    <p class="text-xs">
-      Let's compile the functional dependencies ($F_i$) of the split tables to verify if all original dependencies ($F$) can be recovered:
-      $F_1 = \{A \rightarrow B\}$, $F_2 = \{C \rightarrow D\}$, and $F_3 = \{AC \rightarrow EF\}$.
-      The union of these is $F_1 \cup F_2 \cup F_3 = \{A \rightarrow B, C \rightarrow D, AC \rightarrow EF\} = F$.
-      Since the original dependency set is preserved, this decomposition is **dependency-preserving**.
+    <p class="text-xs leading-relaxed mt-1">
+      Let's compile the functional dependencies (<strong>F<sub>i</sub></strong>) of the split tables to verify if all original dependencies (<strong>F</strong>) can be recovered:<br/>
+      <strong>F<sub>1</sub></strong> = {A &rarr; B}, <strong>F<sub>2</sub></strong> = {C &rarr; D}, and <strong>F<sub>3</sub></strong> = {AC &rarr; EF}.<br/>
+      The union of these is <strong>F<sub>1</sub> &cup; F<sub>2</sub> &cup; F<sub>3</sub></strong> = {A &rarr; B, C &rarr; D, AC &rarr; EF} = <strong>F</strong>.<br/>
+      Since the original dependency set is preserved, this decomposition is <strong>dependency-preserving</strong>.
     </p>`,
     keywords: ['Decomposition', 'Lossless join', 'Dependency preservation', 'Attribute closure', 'Chase method'],
     markingScheme: [
@@ -824,15 +824,15 @@ EC22 | VLSI  | ECE
     question: 'Consider an Employee-Works database schema. Write comprehensive SQL queries demonstrating nested queries, correlated subqueries, complex string operations, aggregations, and outer joins.',
     answer: `Let's use the following database schema representing corporate employment:
     
-    <div class="p-2 border rounded bg-slate-50 font-mono text-[10px] space-y-1">
+    <div class="p-3 border border-white/10 rounded-xl bg-slate-950/60 font-mono text-[10.5px] space-y-1.5 text-slate-300 overflow-x-auto block w-full no-scrollbar">
       <div><strong>EMPLOYEE</strong>(<u>Emp_No</u>, Emp_Name, Job_Title, Salary, Dept_No, Manager_No)</div>
       <div><strong>DEPARTMENT</strong>(<u>Dept_No</u>, Dept_Name, Loc_ID)</div>
       <div><strong>WORKS_ON</strong>(<u>Emp_No, Project_No</u>, Hours_Worked)</div>
     </div>
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">1. Query 1: Nested Subquery</h4>
-    <mark class="bg-yellow-50 text-[10px] text-yellow-800 font-sans px-1 block mb-1">Task: Retrieve employees whose salaries are higher than the average salary of departments in location 101.</mark>
-    <div class="p-2 border bg-blue-55/10 rounded font-mono text-[10.5px] text-blue-900">
+    <mark class="bg-amber-500/10 border border-amber-500/15 text-amber-300 text-[10px] font-mono px-2.5 py-1.5 rounded-lg block my-1.5 leading-normal">Task: Retrieve employees whose salaries are higher than the average salary of departments in location 101.</mark>
+    <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-[10.5px] text-blue-300 overflow-x-auto block w-full no-scrollbar">
       SELECT Emp_Name, Salary FROM EMPLOYEE<br/>
       WHERE Salary > (<br/>
       &nbsp;&nbsp;SELECT AVG(Salary) FROM EMPLOYEE<br/>
@@ -841,8 +841,8 @@ EC22 | VLSI  | ECE
     </div>
 
     <h4 class="font-semibold text-gray-805 mt-4 text-sm">2. Query 2: Correlated Subquery</h4>
-    <mark class="bg-yellow-50 text-[10px] text-yellow-800 font-sans px-1 block mb-1">Task: Identify employees who earn more than the average salary of their respective departments.</mark>
-    <div class="p-2 border bg-blue-55/10 rounded font-mono text-[10.5px] text-blue-900">
+    <mark class="bg-amber-500/10 border border-amber-500/15 text-amber-300 text-[10px] font-mono px-2.5 py-1.5 rounded-lg block my-1.5 leading-normal">Task: Identify employees who earn more than the average salary of their respective departments.</mark>
+    <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-[10.5px] text-blue-300 overflow-x-auto block w-full no-scrollbar">
       SELECT E1.Emp_Name, E1.Salary, E1.Dept_No<br/>
       FROM EMPLOYEE E1<br/>
       WHERE E1.Salary > (<br/>
@@ -852,8 +852,8 @@ EC22 | VLSI  | ECE
     </div>
 
     <h4 class="font-semibold text-gray-805 mt-4 text-sm">3. Query 3: Multi-column Grouping with HAVING and Nested Joins</h4>
-    <mark class="bg-yellow-50 text-[10px] text-yellow-800 font-sans px-1 block mb-1">Task: Display the departments with more than five employees, showing the department name and total hours worked on assigned projects.</mark>
-    <div class="p-2 border bg-blue-55/10 rounded font-mono text-[10.5px] text-blue-900">
+    <mark class="bg-amber-500/10 border border-amber-500/15 text-amber-300 text-[10px] font-mono px-2.5 py-1.5 rounded-lg block my-1.5 leading-normal">Task: Display the departments with more than five employees, showing the department name and total hours worked on assigned projects.</mark>
+    <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-[10.5px] text-blue-300 overflow-x-auto block w-full no-scrollbar">
       SELECT D.Dept_Name, COUNT(E.Emp_No) AS Emp_Count, SUM(W.Hours_Worked) AS Total_Hours<br/>
       FROM DEPARTMENT D<br/>
       JOIN EMPLOYEE E ON D.Dept_No = E.Dept_No<br/>
@@ -893,7 +893,7 @@ EC22 | VLSI  | ECE
     type: '2marks',
     question: 'Sketch the state transition diagram of a transaction. Briefly define its states.',
     answer: `During execution, a database transaction moves through several states:
-    <div class="p-2 border border-slate-100 bg-slate-50 font-mono text-[10px] my-1 leading-tight rounded">
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-350 font-mono text-[10.5px] overflow-x-auto block w-full no-scrollbar leading-relaxed">
        [ Active ] ---> (Read/Write operations)<br/>
            |<br/>
            v  (Operations completed)<br/>
@@ -1031,13 +1031,13 @@ EC22 | VLSI  | ECE
     answer: `When concurrency conflict rates are low, locking overhead can degrade system performance. Alternative non-locking protocols optimize transaction throughput:
 
     <h4 class="font-semibold text-gray-805 mt-2 text-sm">1. Timestamp-Ordering Protocol</h4>
-    <p class="text-xs">Assigns a unique monotonic timestamp $TS(T_i)$ to each transaction on startup. Every database item $Q$ maintains two timestamps: $W\_TS(Q)$ (largest commit-write timestamp) and $R\_TS(Q)$ (largest read timestamp).</p>
+    <p class="text-xs">Assigns a unique monotonic timestamp <strong>TS(T<sub>i</sub>)</strong> to each transaction on startup. Every database item Q maintains two timestamps: <strong>W_TS(Q)</strong> (largest commit-write timestamp) and <strong>R_TS(Q)</strong> (largest read timestamp).</p>
     <ul class="list-disc pl-5 text-xs mt-1.5 space-y-1">
-      <li><strong>Read Rule:</strong> If $T_i$ requests a Read($Q$), and $TS(T_i) < W\_TS(Q)$, the item was already updated by a younger transaction. $T_i$ is rolled back. Otherwise, read succeeds, and $R\_TS(Q) = \\max(R\_TS(Q), TS(T_i))$.</li>
-      <li><strong>Write Rule:</strong> If $T_i$ requests a Write($Q$), and $TS(T_i) < R\_TS(Q)$, a younger transaction is already reading $Q$. $T_i$ is rolled back. If $TS(T_i)$ is also less than $W\_TS(Q)$, $T_i$ is attempting to write a stale value (Thomas Write Rule can sometimes ignore this, otherwise, roll back).</li>
+      <li><strong>Read Rule:</strong> If <strong>T<sub>i</sub></strong> requests a Read(Q), and <strong>TS(T<sub>i</sub>) &lt; W_TS(Q)</strong>, the item was already updated by a younger transaction. <strong>T<sub>i</sub></strong> is rolled back. Otherwise, read succeeds, and <strong>R_TS(Q) = max(R_TS(Q), TS(T<sub>i</sub>))</strong>.</li>
+      <li><strong>Write Rule:</strong> If <strong>T<sub>i</sub></strong> requests a Write(Q), and <strong>TS(T<sub>i</sub>) &lt; R_TS(Q)</strong>, a younger transaction is already reading Q. <strong>T<sub>i</sub></strong> is rolled back. If <strong>TS(T<sub>i</sub>)</strong> is also less than <strong>W_TS(Q)</strong>, <strong>T<sub>i</sub></strong> is attempting to write a stale value (Thomas Write Rule can sometimes ignore this, otherwise, roll back).</li>
     </ul>
 
-    <h4 class="font-semibold text-gray-805 mt-3 text-sm">2. Validation-Based (Optimistic) Protocol</h4>
+    <h4 class="font-semibold text-gray-855 mt-3 text-sm">2. Validation-Based (Optimistic) Protocol</h4>
     <p class="text-xs">Assumes transaction conflicts are rare. It executes transactions without locking, validating conflicts only before final commits. The transaction lifespan is split into three phases:</p>
     <ol class="list-decimal pl-5 text-xs mt-1.5 space-y-1">
       <li><strong>Read Phase:</strong> Executes transaction updates inside local, temporary memory buffers.</li>
@@ -1062,22 +1062,22 @@ EC22 | VLSI  | ECE
     <h4 class="font-semibold text-gray-850 mt-3 text-sm">1. Deadlock Prevention Strategies</h4>
     <p class="text-xs">Prevention schemes assign startup timestamps to transactions to determine priority in conflict situations, avoiding circular waits:</p>
     <ul class="list-disc pl-5 text-xs mt-1.5 space-y-2">
-      <li><strong>Wait-Die Scheme (Non-preemptive):</strong> If transaction $T_{\\text{old}}$ requests a resource held by $T_{\\text{young}}$, $T_{\\text{old}}$ is allowed to wait. If $T_{\\text{young}}$ requests a resource held by $T_{\\text{old}}$, $T_{\\text{young}}$ "dies" (aborts and restarts).</li>
-      <li><strong>Wound-Wait Scheme (Preemptive):</strong> If $T_{\\text{old}}$ requests a resource held by $T_{\\text{young}}$, $T_{\\text{old}}$ preempts $T_{\\text{young}}$ ("wounds" it, triggering an abort). If $T_{\\text{young}}$ requests a resource held by $T_{\\text{old}}$, $T_{\\text{young}}$ is allowed to wait.</li>
+      <li><strong>Wait-Die Scheme (Non-preemptive):</strong> If transaction <strong>T<sub>old</sub></strong> requests a resource held by <strong>T<sub>young</sub></strong>, <strong>T<sub>old</sub></strong> is allowed to wait. If <strong>T<sub>young</sub></strong> requests a resource held by <strong>T<sub>old</sub></strong>, <strong>T<sub>young</sub></strong> "dies" (aborts and restarts).</li>
+      <li><strong>Wound-Wait Scheme (Preemptive):</strong> If <strong>T<sub>old</sub></strong> requests a resource held by <strong>T<sub>young</sub></strong>, <strong>T<sub>old</sub></strong> preempts <strong>T<sub>young</sub></strong> ("wounds" it, triggering an abort). If <strong>T<sub>young</sub></strong> requests a resource held by <strong>T<sub>old</sub></strong>, <strong>T<sub>young</sub></strong> is allowed to wait.</li>
     </ul>
 
     <h4 class="font-semibold text-gray-850 mt-3 text-sm">2. Deadlock Detection (Wait-For Graphs)</h4>
-    <p class="text-xs">Allows deadlocks to occur, periodically checking for lock conflicts. The concurrency system maintains a **Wait-For Graph (WFG)**, where nodes represent active transactions and directed edges $T_1 \rightarrow T_2$ indicate $T_1$ is waiting for a lock held by $T_2$.</p>
-    <div class="p-2 border bg-slate-50 rounded font-mono text-[10px] my-1 leading-normal">
-      -- DEADLOCK PATH DETECTED --<br/>
-      T1 --(needs lock)--> T2 --(needs lock)--> T3 --(needs lock)--> T1  [Cycle found: Deadlock exists!]
+    <p class="text-xs">Allows deadlocks to occur, periodically checking for lock conflicts. The concurrency system maintains a <strong>Wait-For Graph (WFG)</strong>, where nodes represent active transactions and directed edges <strong>T<sub>1</sub> &rarr; T<sub>2</sub></strong> indicate T<sub>1</sub> is waiting for a lock held by T<sub>2</sub>.</p>
+    <div class="p-3 border border-white/10 bg-slate-950/60 rounded-xl font-mono text-[10px] my-2 leading-relaxed text-slate-350 overflow-x-auto block w-full no-scrollbar">
+      <span class="text-rose-400 font-extrabold">&mdash;&mdash; DEADLOCK PATH DETECTED &mdash;&mdash;</span><br/>
+      T1 &mdash;(needs lock)&rarr; T2 &mdash;(needs lock)&rarr; T3 &mdash;(needs lock)&rarr; T1  <span class="text-amber-400 font-bold">[Cycle found: Deadlock exists!]</span>
     </div>
 
     <h4 class="font-semibold text-gray-850 mt-3 text-sm">3. Deadlock Recovery Steps</h4>
     <p class="text-xs">Once a cycle is detected, the database engine must restore system progress using these recovery steps:</p>
     <ul class="list-disc pl-5 text-xs space-y-1">
       <li><strong>Victim Selection:</strong> Roll back the transaction with the lowest cost (e.g., fewest updates, shortest execution duration) to minimize lost progress.</li>
-      <li><strong>Rollback Strategy:</strong> Decide whether to perform a **Total Rollback** or a **Partial Rollback** to a safe savepoint.</li>
+      <li><strong>Rollback Strategy:</strong> Decide whether to perform a <strong>Total Rollback</strong> or a <strong>Partial Rollback</strong> to a safe savepoint.</li>
       <li><strong>Starvation Prevention:</strong> Ensure the same transaction is not repeatedly chosen as the deadlock victim by incrementing an age factor on each rollback.</li>
     </ul>`,
     keywords: ['Deadlock Prevention', 'Wait-die', 'Wound-wait', 'Wait-for graph', 'Victim selection'],
@@ -1097,7 +1097,7 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. The Role of the Transaction Log</h4>
     <p class="text-xs">All database updates must be written to stable secondary storage as log records before being flushed to database files. This is called the <strong>Write-Ahead Logging (WAL)</strong> protocol.</p>
-    <div class="p-2.5 my-1.5 border font-mono text-[9px] bg-slate-50 rounded leading-tight leading-normal text-slate-800 border-slate-100">
+    <div class="p-3 my-1.5 border border-white/10 bg-slate-950/60 font-mono text-[10px] text-slate-300 rounded-xl leading-relaxed">
       &lt;T1, Start&gt;<br/>
       &lt;T1, Acc_A, Old_Value: 1000, New_Value: 900&gt;<br/>
       &lt;T1, Commit&gt;
@@ -1105,18 +1105,18 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Recovery Techniques: Deferred vs. Immediate Updates</h4>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-2.5 text-xs">
-      <div class="p-3 border rounded bg-blue-50/20 border-blue-105">
-        <strong class="text-blue-900 block mb-1 font-sans">Deferred Updates (No-Undo/Redo)</strong>
+      <div class="p-3 border border-blue-500/20 rounded-xl bg-blue-500/5">
+        <strong class="text-blue-300 block mb-1 font-sans">Deferred Updates (No-Undo/Redo)</strong>
         Updates are deferred and kept in local buffers until transaction commit, writing to the physical database only <em>after</em> the transaction is logged.
-        <ul class="list-disc pl-4 mt-1 space-y-1 text-gray-700">
+        <ul class="list-disc pl-4 mt-1 space-y-1 text-slate-400">
           <li><strong>Crash before commit:</strong> Ignore update entries. No ROLLBACK needed.</li>
           <li><strong>Crash after commit:</strong> Reapply write changes using REDO logs.</li>
         </ul>
       </div>
-      <div class="p-3 border rounded bg-orange-50/20 border-orange-105">
-        <strong class="text-orange-950 block mb-1 font-sans">Immediate Updates (Undo/Redo)</strong>
+      <div class="p-3 border border-orange-500/20 rounded-xl bg-orange-500/5">
+        <strong class="text-orange-300 block mb-1 font-sans">Immediate Updates (Undo/Redo)</strong>
         Allows concurrent operations to flush modified buffer pages directly to secondary disk storage before transaction commits.
-        <ul class="list-disc pl-4 mt-1 space-y-1 text-gray-700">
+        <ul class="list-disc pl-4 mt-1 space-y-1 text-slate-400">
           <li><strong>Crash before commit:</strong> Must reverse uncommited changes using UNDO logs.</li>
           <li><strong>Crash after commit:</strong> Redo updates using REDO logs to confirm durability.</li>
         </ul>
@@ -1125,7 +1125,7 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">3. Optimizing Recovery with Checkpoints</h4>
     <p class="text-xs">Without checkpoints, the database engine must scan and replay the entire transaction log from the beginning of its history, which is slow and inefficient.</p>
-    <div class="p-1 px-3 border border-dashed rounded bg-slate-50 my-1 font-mono text-[10px] leading-tight text-slate-650">
+    <div class="p-3 border border-dashed border-white/10 rounded-xl bg-slate-950/40 my-1 font-mono text-[10.5px] leading-relaxed text-slate-300">
       -- CHECKPOINT TRANSACTION FLOW --<br/>
       1. Write remaining cached dirty database blocks to disk.<br/>
       2. Write a &lt;Checkpoint L&gt; record to the log, listing all active transaction IDs (L).<br/>
@@ -1152,38 +1152,38 @@ EC22 | VLSI  | ECE
 
     <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. Concept of Conflict Equivalency</h4>
     <p class="text-xs">Two actions in a schedule conflict if they belong to different transactions, access the same data item, and at least one of them is a <strong>Write</strong> operation.</p>
-    <ul class="list-disc pl-5 text-xs font-mono">
-      <li>$R_i(A)$ and $W_j(A)$ conflict.</li>
-      <li>$W_i(A)$ and $W_j(A)$ conflict.</li>
-      <li>$R_i(A)$ and $R_j(A)$ do not conflict (read operations can run concurrently).</li>
+    <ul class="list-disc pl-5 text-xs font-mono my-1.5 space-y-1 text-slate-300">
+      <li><strong>R<sub>i</sub>(A)</strong> and <strong>W<sub>j</sub>(A)</strong> conflict.</li>
+      <li><strong>W<sub>i</sub>(A)</strong> and <strong>W<sub>j</sub>(A)</strong> conflict.</li>
+      <li><strong>R<sub>i</sub>(A)</strong> and <strong>R<sub>j</sub>(A)</strong> do not conflict (read operations can run concurrently).</li>
     </ul>
 
-    <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Target Schedule ($S$)</h4>
-    <div class="p-2 border font-mono text-xs bg-slate-50 rounded">
-      Schedule $S$: $R_1(A); R_2(A); W_1(A); R_2(B); W_2(B); R_1(B); W_1(B)$
+    <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Target Schedule (S)</h4>
+    <div class="p-3 border font-mono text-xs border-white/10 bg-slate-950/60 text-slate-300 rounded-xl overflow-x-auto block w-full no-scrollbar leading-relaxed">
+      Schedule S: <strong>R<sub>1</sub>(A); R<sub>2</sub>(A); W<sub>1</sub>(A); R<sub>2</sub>(B); W<sub>2</sub>(B); R<sub>1</sub>(B); W<sub>1</sub>(B)</strong>
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">3. Constructing the Precedence Graph</h4>
-    <ol class="list-decimal pl-5 text-xs space-y-1.5 mt-1">
+    <ol class="list-decimal pl-5 text-xs space-y-1.5 mt-1.5">
       <li>
         <strong>Step A: Resolve interactions on A:</strong>
-        <p>$R_2(A)$ occurs before $W_1(A)$. Since these actions conflict, this adds a directed edge: <strong>$T_2 \rightarrow T_1$</strong>.</p>
+        <p>R<sub>2</sub>(A) occurs before W<sub>1</sub>(A). Since these actions conflict, this adds a directed edge: <strong>T<sub>2</sub> &rarr; T<sub>1</sub></strong>.</p>
       </li>
       <li>
         <strong>Step B: Resolve interactions on B:</strong>
-        <p>$W_2(B)$ occurs before $R_1(B)$. Since this is a Write-Read conflict on the same item, this adds a directed edge: <strong>$T_2 \rightarrow T_1$</strong> (reaffirming the edge).</p>
+        <p>W<sub>2</sub>(B) occurs before R<sub>1</sub>(B). Since this is a Write-Read conflict on the same item, this adds a directed edge: <strong>T<sub>2</sub> &rarr; T<sub>1</sub></strong> (reaffirming the edge).</p>
       </li>
     </ol>
     
-    <div class="p-3 my-2 border border-slate-200 bg-slate-100 rounded-lg text-slate-700 font-mono text-xs text-center">
+    <div class="p-4 my-2 border border-white/10 bg-slate-950/60 rounded-xl text-slate-300 font-mono text-xs overflow-x-auto whitespace-pre block w-full no-scrollbar text-center">
          +======+                   +======+
          |  T2  |==================>|  T1  |   [Directed Graph contains NO cycle]
          +======+                   +======+
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">4. Serializability Conclusion</h4>
-    <p class="text-xs">
-      Since the precedence graph contains **no directed cycles**, the schedule is **Conflict Serializable**. The equivalent serial execution order of this schedule is **$T_2 \rightarrow T_1$**.
+    <p class="text-xs leading-relaxed">
+      Since the precedence graph contains <strong>no directed cycles</strong>, the schedule is <strong>Conflict Serializable</strong>. The equivalent serial execution order of this schedule is <strong>T<sub>2</sub> &rarr; T<sub>1</sub></strong>.
     </p>`,
     keywords: ['Conflict serializability', 'Precedence Graph', 'Conflict operations', 'Directed Graph cycle'],
     markingScheme: [
@@ -1307,11 +1307,11 @@ EC22 | VLSI  | ECE
     </ul>
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">2. Structure of B+ Tree Nodes</h4>
-    <p class="text-xs">A B+ Tree is a balanced, multi-way search tree. An internal node of order $p$ is structured as:</p>
-    <div class="p-2 border font-mono text-[10px] bg-slate-50 my-1 rounded text-center">
-      [ P1 | K1 | P2 | K2 | ... | P_n-1 | K_n-1 | P_n ]
+    <p class="text-xs">A B+ Tree is a balanced, multi-way search tree. An internal node of order <strong>p</strong> is structured as:</p>
+    <div class="p-3 border border-white/10 bg-slate-950/60 my-2 rounded-xl text-center text-slate-355 font-mono text-[10.5px] overflow-x-auto block w-full no-scrollbar font-bold tracking-wider">
+      [ P<sub>1</sub> | K<sub>1</sub> | P<sub>2</sub> | K<sub>2</sub> | ... | P<sub>n-1</sub> | K<sub>n-1</sub> | P<sub>n</sub> ]
     </div>
-    <p class="text-xs">Where $P_i$ are pointers to child nodes, and $K_i$ are key search values sorted in ascending order ($K_1 < K_2 < ... < K_{n-1}$). Leaf nodes store pointers directly to physical records.</p>
+    <p class="text-xs leading-relaxed">Where <strong>P<sub>i</sub></strong> are pointers to child nodes, and <strong>K<sub>i</sub></strong> are key search values sorted in ascending order (<strong>K<sub>1</sub> &lt; K<sub>2</sub> &lt; ... &lt; K<sub>n-1</sub></strong>). Leaf nodes store pointers directly to physical records.</p>
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">3. Dynamic Node Restructuring Operations</h4>
     <ul class="list-disc pl-5 text-xs space-y-2 mt-1.5">
@@ -1324,7 +1324,7 @@ EC22 | VLSI  | ECE
       </li>
       <li>
         <strong>Deletion:</strong>
-        <p>Locates the leaf node containing the key to delete. If deleting the key causes underflow (node has fewer than $\lceil p/2 \rceil$ elements), the node either **borrows** a key from a sibling node or **merges** with it, updating the parent node as needed.</p>
+        <p>Locates the leaf node containing the key to delete. If deleting the key causes underflow (node has fewer than <strong>&lceil;p/2&rceil;</strong> elements), the node either **borrows** a key from a sibling node or **merges** with it, updating the parent node as needed.</p>
       </li>
     </ul>`,
     keywords: ['Secondary Index', 'B+ Tree indexing', 'Leaf splitting', 'Borrowing', 'Node Merging'],
@@ -1343,8 +1343,8 @@ EC22 | VLSI  | ECE
     answer: `Query evaluation plans define how a query is executed. The DBMS query engine translates declarative SQL queries into active, low-level execution plans.
 
     <h4 class="font-semibold text-gray-805 mt-2 text-sm">1. Execution and Cost Metrics</h4>
-    <p class="text-xs">The database engine evaluates query plans based on estimated execution costs, measured primarily by number of **disk blocks transferred ($b$)** and **disk seek times ($s$)**. Crucial cost metrics include:</p>
-    <div class="p-2.5 my-1.5 border font-mono text-[9.5px] bg-slate-55/10 rounded border-slate-200">
+    <p class="text-xs">The database engine evaluates query plans based on estimated execution costs, measured primarily by number of <strong>disk blocks transferred (b)</strong> and <strong>disk seek times (s)</strong>. Crucial cost metrics include:</p>
+    <div class="p-3 my-1.5 border border-white/10 bg-slate-950/60 font-mono text-xs rounded-xl text-slate-300">
       Cost Estimate = (b * Block_Transfer_Time) + (s * Seek_Time)
     </div>
 
@@ -1354,7 +1354,7 @@ EC22 | VLSI  | ECE
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">3. Join Evaluation Methods</h4>
     <ul class="list-disc pl-5 text-xs space-y-2.5 mt-1.5">
       <li>
-        <strong>Nested-Loop Join:</strong> For every tuple in the outer relation, the engine loops through and scans the inner relation. Simple, but slow ($O(N \times M)$ complexity).
+        <strong>Nested-Loop Join:</strong> For every tuple in the outer relation, the engine loops through and scans the inner relation. Simple, but slow (<strong>O(N &times; M)</strong> complexity).
       </li>
       <li>
         <strong>Block Nested-Loop Join:</strong> Loops through the outer relation block-by-block instead of tuple-by-tuple, reducing disk I/O operations.
@@ -1382,20 +1382,20 @@ EC22 | VLSI  | ECE
     answer: `<strong>Query Optimization</strong> selects the most efficient execution plan for a query based on estimated evaluation costs.
 
     <h4 class="font-semibold text-gray-850 mt-2.5 text-sm">1. Heuristic Query Optimization (Algebra Optimization)</h4>
-    <p class="text-xs">Applies heuristic rules to transform a relational algebra query tree into an equivalent, more efficient tree, optimizing the query structure before execution execution:</p>
-    <ul class="list-disc pl-5 text-xs mt-1.5 space-y-1 bg-slate-50 p-2 rounded border border-dashed text-gray-700">
-      <li><strong>Perform Selection Early:</strong> Applies selections ($\sigma$) early in the query tree to reduce the size of intermediate relations before costly join operations.</li>
-      <li><strong>Perform Projection Early:</strong> Projects only necessary columns ($\pi$) to minimize tuple width in memory.</li>
-      <li><strong>Combine Selection and Cartesian Product:</strong> Converts Cartesian products ($R \times S$) followed by selection into highly efficient Join operations ($R \bowtie S$).</li>
+    <p class="text-xs">Applies heuristic rules to transform a relational algebra query tree into an equivalent, more efficient tree, optimizing the query structure before execution:</p>
+    <ul class="list-disc pl-5 text-xs mt-1.5 space-y-1 bg-slate-950/40 p-3 rounded-xl border border-white/10 text-slate-300">
+      <li><strong>Perform Selection Early:</strong> Applies selections (<strong>&sigma;</strong>) early in the query tree to reduce the size of intermediate relations before costly join operations.</li>
+      <li><strong>Perform Projection Early:</strong> Projects only necessary columns (<strong>&pi;</strong>) to minimize tuple width in memory.</li>
+      <li><strong>Combine Selection and Cartesian Product:</strong> Converts Cartesian products (<strong>R &times; S</strong>) followed by selection into highly efficient Join operations (<strong>R &#8904; S</strong>).</li>
     </ul>
 
     <h4 class="font-semibold text-gray-850 mt-3.5 text-sm">2. Cost-Based Optimization</h4>
-    <p class="text-xs">Estimates the physical execution cost of alternative query evaluation plans. The optimizer uses database statistics (from the system catalog) to project intermediate relation sizes, choosing the plan with the lowest estimated disk I/O cost.</p>
+    <p class="text-xs leading-relaxed">Estimates the physical execution cost of alternative query evaluation plans. The optimizer uses database statistics (from the system catalog) to project intermediate relation sizes, choosing the plan with the lowest estimated disk I/O cost.</p>
     
-    <div class="p-2 border bg-blue-50/10 font-mono text-[10px] my-1.5 rounded">
+    <div class="p-3 border border-white/10 bg-slate-950/60 font-mono text-[10px] my-2 rounded-xl text-slate-300 overflow-x-auto block w-full no-scrollbar">
       -- SQL AST OPTIMIZED TRANSFORMATION --<br/>
-      Original:  $\sigma_{Sales > 1000} (Employee \times Monthly\_Report)$ &lt;-- Highly Inefficient<br/>
-      Heuristic: $Employee \bowtie_{Join\_Key} (\sigma_{Sales > 1000}(Monthly\_Report))$ &lt;-- High I/O Reduction!
+      Original:  &sigma;<sub>Sales &gt; 1000</sub> (Employee &times; Monthly_Report) &lt;-- Highly Inefficient<br/>
+      Heuristic: Employee &#8904;<sub>Join_Key</sub> (&sigma;<sub>Sales &gt; 1000</sub>(Monthly_Report)) &lt;-- High I/O Reduction!
     </div>`,
     keywords: ['Query Optimization', 'Heuristic optimization', 'Cost-based optimization', 'Query Tree', 'Logical AST transformation'],
     markingScheme: [
@@ -1433,20 +1433,20 @@ EC22 | VLSI  | ECE
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-4 text-sm">2. Structural RAID Representation</h4>
-    <div class="grid grid-cols-2 gap-4 text-slate-700 font-mono text-[10px] my-2">
-      <div class="border p-2 bg-slate-50">
-        <strong>RAID 0 (Striping)</strong><br/>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-slate-300 font-mono text-[11px] my-2">
+      <div class="border border-white/10 p-3 bg-slate-950/60 rounded-xl overflow-x-auto block w-full no-scrollbar">
+        <strong class="text-blue-300 block mb-1">RAID 0 (Striping)</strong>
         Disk 1: [ Block 1, Block 3 ]<br/>
         Disk 2: [ Block 2, Block 4 ]
       </div>
-      <div class="border p-2 bg-slate-50">
-        <strong>RAID 1 (Mirroring)</strong><br/>
+      <div class="border border-white/10 p-3 bg-slate-950/60 rounded-xl overflow-x-auto block w-full no-scrollbar">
+        <strong class="text-blue-300 block mb-1">RAID 1 (Mirroring)</strong>
         Disk 1: [ Block 1, Block 2 ]<br/>
         Disk 2: [ Block 1, Block 2 ]
       </div>
     </div>
-    <div class="border p-2 bg-slate-50 font-mono text-[10px] my-1 leading-snug">
-      <strong>RAID 5 (Distributed Parity Scheme over 3 Disks)</strong><br/>
+    <div class="border border-white/10 p-3.5 bg-slate-950/60 font-mono text-[11px] my-2 rounded-xl text-slate-350 leading-relaxed overflow-x-auto block w-full no-scrollbar">
+      <strong class="text-blue-300 block mb-1">RAID 5 (Distributed Parity Scheme over 3 Disks)</strong>
       Disk 1: Block A1&nbsp;&nbsp;&nbsp;&nbsp; Block B1&nbsp;&nbsp;&nbsp;&nbsp; Parity C<br/>
       Disk 2: Block A2&nbsp;&nbsp;&nbsp;&nbsp; Parity B&nbsp;&nbsp;&nbsp;&nbsp; Block C1<br/>
       Disk 3: Parity A&nbsp;&nbsp;&nbsp;&nbsp; Block B2&nbsp;&nbsp;&nbsp;&nbsp; Block C2
@@ -1467,24 +1467,24 @@ EC22 | VLSI  | ECE
     question: 'Demonstrate B+ Tree index creation. Show step-by-step leaf node splitting, key copy-ups, and structural balances for inserting keys (2, 3, 5, 7, 11, 13, 17) into an initially empty B+ Tree of order p=3.',
     answer: `Let's trace B+ Tree insertions step-by-step.
     
-    <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. Properties of a B+ Tree of Order $p=3$</h4>
-    <ul class="list-disc pl-5 mt-1 text-xs space-y-1">
-      <li>Maximum key search capacity in a node: $p-1 = 2$ keys.</li>
-      <li>Maximum child pointers: $p = 3$ pointers.</li>
-      <li>Minimum key capacity in a node: $\lceil p/2 \rceil - 1 = 1$ key.</li>
+    <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. Properties of a B+ Tree of Order p = 3</h4>
+    <ul class="list-disc pl-5 mt-1.5 text-xs space-y-1">
+      <li>Maximum key search capacity in a node: <strong>p - 1 = 2</strong> keys.</li>
+      <li>Maximum child pointers: <strong>p = 3</strong> pointers.</li>
+      <li>Minimum key capacity in a node: <strong>&lceil;p/2&rceil; - 1 = 1</strong> key.</li>
     </ul>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Insertion Trace Process</h4>
-    <ol class="list-decimal pl-5 text-xs space-y-4">
+    <ol class="list-decimal pl-5 text-xs space-y-4 mt-1.5">
       <li>
         <strong>Step A: Insert 2, 3:</strong>
         <p>The leaf node has room. Keys fit comfortably in sorted order:</p>
-        <span class="font-mono text-[10.5px] bg-slate-50 p-1 rounded inline-block">Leaf: [ 2 | 3 ]</span>
+        <span class="bg-slate-950/60 p-1.5 px-2.5 rounded-lg border border-white/5 inline-block text-slate-300 font-mono text-[10.5px]">Leaf: [ 2 | 3 ]</span>
       </li>
       <li>
         <strong>Step B: Insert 5 (Node Split occurs):</strong>
         <p>Inserting 5 overflows the node to <code>[ 2 | 3 | 5 ]</code>. The leaf node splits into two nodes: <code>[ 2 ]</code> and <code>[ 3 | 5 ]</code>, and the parent index key <code>3</code> is copied up.</p>
-        <div class="p-2 border bg-blue-50/20 font-mono text-[10px] my-1 leading-normal">
+        <div class="p-4 border border-white/10 bg-slate-950/60 rounded-xl text-slate-300 font-mono text-[10px] my-1.5 leading-relaxed overflow-x-auto block w-full no-scrollbar whitespace-pre">
                [ 3 ]<br/>
               /     \\<br/>
           [ 2 ] ---> [ 3 | 5 ]
@@ -1493,7 +1493,7 @@ EC22 | VLSI  | ECE
       <li>
         <strong>Step C: Insert 7 (Leaf Split occurs):</strong>
         <p>Inserting 7 overflows leaf node <code>[3 | 5]</code> to <code>[3 | 5 | 7]</code>. It splits into <code>[ 3 | 5 ]</code> and <code>[ 7 ]</code>, and key <code>5</code> is copied up to the parent.</p>
-        <div class="p-2 border bg-blue-50/20 font-mono text-[10px] my-1 leading-normal">
+        <div class="p-4 border border-white/10 bg-slate-950/60 rounded-xl text-slate-300 font-mono text-[10px] my-1.5 leading-relaxed overflow-x-auto block w-full no-scrollbar whitespace-pre">
               [ 3 | 5 ]<br/>
              /    |    \\<br/>
          [2]->[3|5]->[7]  &lt;--- Keys ordered from left to right via leaf pointers
@@ -1721,7 +1721,7 @@ EC22 | VLSI  | ECE
     </ol>
 
     <h4 class="font-semibold text-gray-805 mt-3 text-sm">Phase 2: Commit Phase (Execution Phase)</h4>
-    <ul class="list-disc pl-5 text-xs space-y-1 bg-slate-50 p-2.5 rounded border border-dashed text-gray-700">
+    <ul class="list-disc pl-5 text-xs space-y-1.5 bg-slate-950/40 p-3.5 rounded-xl border border-white/10 text-slate-300">
       <li><strong>Scenario A (All participants voted VOTE_COMMIT):</strong> 
         The Coordinator writes a "Commit" record to its log and sends a **Global_Commit** message to all participants. Participants commit their local transactions, release locked resources, and return a **Commit_Acknowledge** message.
       </li>
@@ -1751,14 +1751,14 @@ EC22 | VLSI  | ECE
     answer: `Let's practice writing MongoDB query scripts.
 
     <h4 class="font-semibold text-gray-800 mt-2.5 text-sm">1. MongoDB CRUD Query Scenarios</h4>
-    Let's use a <code>employees</code> collections with sample schemas:
-    <span class="block font-sans text-xs mt-1">Sample Document:</span>
-    <div class="p-2 border max-w-lg bg-slate-50 font-mono text-[9.5px] rounded">
+    Let's use an <code>employees</code> collection with sample schemas:
+    <span class="block font-sans text-xs mt-1 text-slate-400">Sample Document:</span>
+    <div class="p-3 border border-white/10 max-w-lg bg-slate-950/60 font-mono text-[9.5px] rounded-xl text-slate-300 overflow-x-auto block w-full no-scrollbar">
       { "_id": 101, "name": "Robert", "dept": "CSE", "salary": 75000, "skills": ["MongoDB", "Rust"] }
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3 text-sm">2. Insertion Queries (Single/Array)</h4>
-    <div class="p-3 my-1 border rounded bg-blue-50/10 font-mono text-[10px] text-blue-900 leading-normal">
+    <div class="p-3.5 my-1.5 border border-white/10 rounded-xl bg-slate-950/60 font-mono text-[10px] text-blue-300 leading-relaxed overflow-x-auto block w-full no-scrollbar">
       // Insert single record<br/>
       db.employees.insertOne({ _id: 102, name: "David", dept: "ECE", salary: 62000, skills: ["C++"] });<br/><br/>
       // Insert multiple records<br/>
@@ -1769,8 +1769,8 @@ EC22 | VLSI  | ECE
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3.5 text-sm">3. Filtering and Projections (Using operators: $gt, $in, $and)</h4>
-    <mark class="bg-yellow-50 text-[10px] text-yellow-800 font-sans px-1 block mb-1">Task: Find CSE employees earning more than 50,000, projecting only their Name and Salary fields, sorted by Salary descending.</mark>
-    <div class="p-3 my-1 border rounded bg-blue-50/10 font-mono text-[10px] text-blue-900 leading-normal">
+    <mark class="bg-amber-500/10 border border-amber-500/15 text-amber-300 text-[10px] font-mono px-2.5 py-1.5 rounded-lg block my-1.5 leading-normal">Task: Find CSE employees earning more than 50,000, projecting only their Name and Salary fields, sorted by Salary descending.</mark>
+    <div class="p-3.5 my-1.5 border border-white/10 rounded-xl bg-slate-950/60 font-mono text-[10px] text-blue-300 leading-relaxed overflow-x-auto block w-full no-scrollbar">
       db.employees.find(<br/>
       &nbsp;&nbsp;{<br/>
       &nbsp;&nbsp;&nbsp;&nbsp;dept: "CSE",<br/>
@@ -1785,8 +1785,8 @@ EC22 | VLSI  | ECE
     </div>
 
     <h4 class="font-semibold text-gray-800 mt-3.5 text-sm">4. Array Filter Query</h4>
-    <mark class="bg-yellow-50 text-[10px] text-yellow-800 font-sans px-1 block mb-1">Task: Find all employees possessing either "Rust" or "SQL" in their skills array.</mark>
-    <div class="p-3 my-1 border rounded bg-blue-50/10 font-mono text-[10px] text-blue-900 leading-normal">
+    <mark class="bg-amber-500/10 border border-amber-500/15 text-amber-300 text-[10px] font-mono px-2.5 py-1.5 rounded-lg block my-1.5 leading-normal">Task: Find all employees possessing either "Rust" or "SQL" in their skills array.</mark>
+    <div class="p-3.5 my-1.5 border border-white/10 rounded-xl bg-slate-950/60 font-mono text-[10px] text-blue-300 leading-relaxed overflow-x-auto block w-full no-scrollbar">
       db.employees.find({ skills: { $in: ["Rust", "SQL"] } });
     </div>`,
     keywords: ['insertMany', 'find operators', '$gt', '$in', 'Projection', 'MongoDB queries'],

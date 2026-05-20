@@ -115,7 +115,7 @@ export default function StudyProgress({
           </button>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
           {units.map(unit => {
             const unitQuestions = questions.filter(q => q.unitId === unit.id);
             const unitTotal = unitQuestions.length;
@@ -128,7 +128,7 @@ export default function StudyProgress({
                 key={unit.id}
                 id={`btn_unit_progress_${unit.id}`}
                 onClick={() => onSelectUnit(unit.id)}
-                className={`text-left p-5 rounded-2xl border transition-all relative overflow-hidden group ${
+                className={`text-left p-3.5 sm:p-5 rounded-2xl border transition-all relative overflow-hidden group ${
                   isActive 
                     ? 'bg-blue-500/15 border-blue-500/40 ring-2 ring-blue-500/10 shadow-lg shadow-blue-500/5' 
                     : 'bg-white/5 border-white/5 text-slate-300 hover:bg-white/10 hover:border-white/15'
