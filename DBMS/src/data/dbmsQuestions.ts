@@ -1762,7 +1762,7 @@ EC22 | VLSI  | ECE
       // Insert single record<br/>
       db.employees.insertOne({ _id: 102, name: "David", dept: "ECE", salary: 62000, skills: ["C++"] });<br/><br/>
       // Insert multiple records<br/>
-      db.employees.insertMany([\br/>
+      db.employees.insertMany([<br/>
       &nbsp;&nbsp;{ _id: 103, name: "Emma", dept: "CSE", salary: 89000, skills: ["SQL", "Java"] },<br/>
       &nbsp;&nbsp;{ _id: 104, name: "Felix", dept: "CSE", salary: 45000, skills: ["Python"] }<br/>
       ]);
